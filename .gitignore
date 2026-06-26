@@ -1,6 +1,26 @@
 # Local resume docs
 *.docx
 
+# Local nested project repos. These are linked from the portfolio,
+# not published inside the portfolio repository.
+fullstack_social_media/
+p4-mapreduce/
+search_engine/
+stock_market_web_runner/
+
+# Local design experiments / previews
+portfolio_floria_preview/
+portfolio_shadcn_preview/
+
+# Local helper scripts
+update.sh
+
+# Local photo drafts not currently referenced by the site
+969fa279949d1afc83e557b4316e4ce3.jpeg
+IMG_3859.png
+IMG_3891.png
+IMG_8378.jpeg
+
 # OS/editor
 .DS_Store
 .vscode/
