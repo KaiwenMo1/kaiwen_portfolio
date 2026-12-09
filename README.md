@@ -1,46 +1,22 @@
 # Kaiwen Mo Portfolio
 
-Static portfolio site for software engineering recruiting.
+[Live portfolio](https://kaiwenmo1.github.io/kaiwen_portfolio/)
 
-## Live Site
+Static GitHub Pages site for software engineering recruiting. The home page introduces my experience and three selected projects: CurbOS, PatchGuard, and the C++ Exchange Simulator. Additional projects and research are in the expandable archive.
 
-https://kaiwenmo1.github.io/kaiwen_portfolio/
-
-## Focus
-
-The portfolio is organized around recruiter-facing engineering signals:
-
-- Developer infrastructure and CI/security tooling: PatchGuard.
-- Data systems and applied ML products: Transfer Rumor Market Impact Engine, World Cup Predictor.
-- Systems fundamentals: C++ exchange simulation, MapReduce, scalable search.
-- Full-stack and applied ML breadth: social platform, ASL translator, geospatial interface.
-
-## Files
-
-- `index.html` - main professional portfolio.
-- `styles.css` - visual system, responsive layout, project cards, motion styles.
-- `script.js` - reveal animations, scroll progress, cursor light, and card tilt.
-- `my_fun_side.html` - personal page for hobbies, travel, and coursework.
-- `search.html` - static search-engine demo snapshot.
-
-## Run Locally
+## Run locally
 
 ```bash
 python3 -m http.server 5500
 ```
 
-Open:
+Open `http://localhost:5500/`. No build, secrets, or project submodules are required.
 
-```text
-http://localhost:5500
-```
+## Maintain and publish
 
-## Update And Publish
+- `index.html` and `portfolio.css`: home page and professional layout.
+- `resume.html` and `Kaiwen_Resume_SWE.pdf`: public résumé. When editing the HTML, update the PDF using the browser's **Print → Save as PDF** with Letter paper and browser headers and footers disabled.
+- `my_fun_side.html`, `search.html`, and `styles.css`: personal page and static search screenshot.
+- `images/curbos-parking-map.png`: screenshot from the [public CurbOS repository](https://github.com/KaiwenMo1/CurbOS/tree/main/docs/context/media).
 
-```bash
-git add index.html styles.css script.js README.md
-git commit -m "Polish FAANG-focused portfolio positioning"
-git push
-```
-
-GitHub Pages updates automatically after the push finishes deploying.
+Commit the changed site files and push to `main`. The linked demo apps are deployed separately and their source code is not part of this site.

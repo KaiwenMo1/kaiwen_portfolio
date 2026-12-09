@@ -4,311 +4,147 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kaiwen Mo | Software Engineer</title>
-  <meta name="description" content="Personal portfolio website for Kaiwen Mo, Software Engineer and UCLA MSCS student." />
+  <meta name="description" content="Kaiwen Mo, UCLA computer science graduate student building backend systems, developer tools, and data products." />
   <meta property="og:title" content="Kaiwen Mo | Software Engineer" />
-  <meta property="og:description" content="Developer tooling, data systems, applied ML, and backend engineering." />
+  <meta property="og:description" content="Selected software engineering projects, internships, and research." />
   <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://kaiwenmo1.github.io/kaiwen_portfolio/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portfolio.css" />
 </head>
-<body class="apple-dynamic">
+<body id="top">
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
-  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
-
   <header class="site-header">
-    <a class="logo" href="#top">Kaiwen Mo</a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <a href="my_fun_side.html">Fun Side</a>
-    </nav>
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top">Kaiwen Mo</a>
+      <nav aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="resume.html">R&eacute;sum&eacute;</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section id="main-content" class="hero container reveal">
-      <div class="hero-layout">
-        <div class="hero-content">
-          <p class="eyebrow">UCLA MSCS + University of Michigan CS/Economics</p>
-          <h1>Software Engineer.</h1>
-          <p class="hero-copy">I build developer tools, data/ML systems, and backend products that turn messy real-world inputs into testable, user-facing software.</p>
-          <div class="hero-actions">
-            <a class="btn primary" href="#projects">View Projects</a>
-            <a class="btn" href="Kaiwen_Resume_SWE.pdf" download>Download Resume</a>
-          </div>
-        </div>
-        <div class="hero-photo-wrap">
-          <img src="sun_headshot.jpeg" alt="Kaiwen Mo headshot" class="hero-headshot" />
-          <div class="hero-console" aria-label="Portfolio status">
-            <div class="console-top">
-              <span class="console-dot"></span>
-              <span>portfolio.yaml</span>
-            </div>
-            <dl>
-              <div>
-                <dt>current</dt>
-                <dd>UCLA MSCS</dd>
-              </div>
-              <div>
-                <dt>focus</dt>
-                <dd>dev tools + data systems</dd>
-              </div>
-              <div>
-                <dt>shipping</dt>
-                <dd>PatchGuard, transfer analyst</dd>
-              </div>
-            </dl>
-          </div>
+  <main id="main-content" tabindex="-1">
+    <section id="about" class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Software Engineer <span aria-hidden="true">/</span> Los Angeles, CA</p>
+        <h1 id="hero-title">Kaiwen Mo</h1>
+        <p class="hero-intro">I build backend systems and developer tools. Lately, that means a parking planner for Los Angeles and a CI tool that shows reviewers what actually ran on a pull request.</p>
+        <p class="hero-education">M.S. Computer Science at UCLA &middot; University of Michigan alum</p>
+        <div class="link-row">
+          <a class="button" href="#projects">Explore Projects <span aria-hidden="true">&darr;</span></a>
+          <a class="text-link" href="https://github.com/KaiwenMo1">GitHub <span aria-hidden="true">&nearr;</span></a>
         </div>
       </div>
+      <figure class="portrait">
+        <img src="sun_headshot.jpeg" alt="Kaiwen Mo" width="3088" height="2320" />
+      </figure>
     </section>
 
-    <section class="credential-rail container reveal" aria-label="Professional snapshot">
-      <p><span>Current</span>UCLA M.S. Computer Science</p>
-      <p><span>Foundation</span>Michigan CS + Economics Honors</p>
-      <p><span>Engineering</span>C++ · Python · TypeScript · Docker</p>
-      <p><span>Experience</span>Software Engineer / AI Team Lead</p>
-    </section>
-
-    <section id="about" class="container panel reveal">
-      <h2>About</h2>
-      <p>I completed a B.S. in Computer Science and Economics Honors at the University of Michigan and am continuing with an M.S. in Computer Science at UCLA.</p>
-      <p>My strongest work sits where product sense meets systems depth: developer tooling, distributed coordination, search infrastructure, ML-backed forecasting, and data-heavy sports/finance research.</p>
-      <p>I like projects with inspectable behavior: clear APIs, reproducible pipelines, measurable outputs, and interfaces that make complex systems easier to trust.</p>
-      <p><a href="my_fun_side.html" class="inline-link">See my fun side (photos, hobbies, travel, and coursework)</a></p>
-    </section>
-
-    <section class="container panel reveal">
-      <h2>Education</h2>
-      <div class="education-grid">
-        <article class="education-item">
-          <p class="time">Graduate</p>
-          <h3>University of California, Los Angeles</h3>
-          <p>M.S. in Computer Science</p>
-          <p>Expected May 2028</p>
+    <section id="experience" class="shell ledger" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div class="ledger-rows">
+        <article class="ledger-row">
+          <div><h3>Wade Trim</h3><p class="role">Software Engineer Intern &middot; Michigan MDP</p></div>
+          <p class="date">Jan&ndash;May 2026</p>
+          <p>Industry-sponsored software engineering project through the University of Michigan. Project details are not public.</p>
         </article>
-        <article class="education-item">
-          <p class="time">Undergraduate</p>
-          <h3>University of Michigan</h3>
-          <p>B.S. in Computer Science and Economics Honors</p>
-          <p>May 2026</p>
-          <p>GPA: 3.80 / 4.00</p>
+        <article class="ledger-row">
+          <div><h3>Next Play Games</h3><p class="role">Software Engineer Intern &middot; AI Team Lead</p></div>
+          <p class="date">May&ndash;Aug 2025</p>
+          <p>Built a football video pipeline that mapped player and ball detections to field coordinates to infer plays. Also built pose feedback for 20+ youth sports movements.</p>
+        </article>
+        <article class="ledger-row">
+          <div><h3>Optiver FutureFocus</h3><p class="role">Technology Program Participant</p></div>
+          <p class="date">Sep 2026</p>
+          <p>Built and tuned an automated market maker in a simulated exchange, balancing order-book pricing, inventory risk, and fill quality.</p>
         </article>
       </div>
     </section>
 
-    <section id="projects" class="container reveal">
-      <div class="section-head">
-        <h2>Engineering proof, not just project names.</h2>
-        <p>Ordered for recruiter scan: developer infrastructure and data/ML systems first, then systems foundations and full-stack products.</p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card case-study-card project-patchguard featured-card">
-          <div class="project-copy">
-            <p class="tag tag-patchguard">CI / Security Tool</p>
-            <h3>PatchGuard</h3>
-            <p>CI system for AI-generated code that turns pull-request review into reproducible evidence, policy decisions, and reviewer-ready reports.</p>
-            <ul>
-              <li>Fetches public GitHub PRs, checks out changed code, extracts affected Python functions with AST analysis, and applies configurable merge-risk policy.</li>
-              <li>Runs targeted verification in a Docker sandbox with pytest, Ruff, Bandit, security signals, partial-report handling, and deterministic risk scoring.</li>
-              <li>Ships across CLI, FastAPI, React + TypeScript, GitHub Actions, and PR comments.</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://kaiwenmo1.github.io/patchguard/" class="inline-link strong" target="_blank" rel="noopener noreferrer">Open Demo</a>
-              <a href="https://github.com/KaiwenMo1/patchguard" class="inline-link" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
-            </div>
+    <section id="projects" class="shell work" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected Projects</h2>
+      <article class="spotlight" aria-labelledby="curbos-title">
+        <div class="spotlight-copy">
+          <p class="eyebrow">Geospatial Systems</p>
+          <h3 id="curbos-title">CurbOS</h3>
+          <p>A Los Angeles parking planner that brings curb rules, parking facilities, and drive-to-walk routes into one map.</p>
+          <p>I built Go and PostGIS search that ranks nearby alternatives and shows the source and age of observations. The public map uses dated reports, not live vacancy predictions.</p>
+          <div class="link-row">
+            <a class="button" href="https://kaiwenmo1.github.io/CurbOS/">Explore the Map <span aria-hidden="true">&nearr;</span></a>
+            <a class="text-link" href="https://github.com/KaiwenMo1/CurbOS">CurbOS Source <span aria-hidden="true">&nearr;</span></a>
           </div>
-          <a class="project-visual project-visual-patchguard" href="https://kaiwenmo1.github.io/patchguard/" target="_blank" rel="noopener noreferrer" aria-label="Open PatchGuard demo">
-            <img src="images/patchguard-dashboard.svg" alt="PatchGuard dashboard showing merge risk, policy gate, and verification evidence" />
-          </a>
-        </article>
+        </div>
+        <figure class="map-preview">
+          <img src="images/curbos-parking-map.png" alt="CurbOS map showing parking options and source-dated observations near Weyburn Avenue in Westwood" width="1400" height="920" loading="lazy" />
+          <figcaption>Greater LA Lite &middot; Westwood</figcaption>
+        </figure>
+      </article>
 
-        <article class="project-card case-study-card project-transfer featured-card">
-          <div class="project-copy">
-            <p class="tag tag-transfer">Data Intelligence System</p>
-            <h3>Transfer Rumor Market Impact Engine</h3>
-            <p>Turns noisy transfer coverage into structured claims, credibility scores, stock-event datasets, and analyst-facing evidence.</p>
-            <ul>
-              <li>Built ingestion, claim extraction, duplicate clustering, public-club ticker matching, and event-study feature generation.</li>
-              <li>Connects credibility scoring with market context, data-quality audits, backtests, daily briefings, and Evidence RAG.</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://kaiwenmo1.github.io/soccer_transfer_rumor_impacts/" class="inline-link strong" target="_blank" rel="noopener noreferrer">Open Dashboard</a>
-              <a href="https://github.com/KaiwenMo1/soccer_transfer_rumor_impacts" class="inline-link" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
-            </div>
-          </div>
-          <a class="project-visual" href="https://kaiwenmo1.github.io/soccer_transfer_rumor_impacts/" target="_blank" rel="noopener noreferrer" aria-label="Open transfer market impact dashboard">
-            <img src="images/transfer-dashboard.svg" alt="Transfer market impact dashboard with stock signals, watchlist, and credibility leaderboards" />
-          </a>
-        </article>
-
-        <article class="project-card case-study-card project-worldcup featured-card">
-          <div class="project-copy">
-            <p class="tag tag-worldcup">Forecasting Product</p>
-            <h3>2026 World Cup Predictor</h3>
-            <p>ML-backed tournament forecasting platform with simulation, exact-score modeling, scenario controls, and an analyst-style intelligence desk.</p>
-            <ul>
-              <li>Compares match-outcome, xG, penalty, and ensemble components using leakage-safe historical features.</li>
-              <li>Ships simulation APIs, bracket UI, squad explorer, xG lab, evidence retrieval, and inspectable agent traces.</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/KaiwenMo1/worldcup2026" class="inline-link strong" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
-            </div>
-            <p class="demo-note">Live deployment coming after final data/API cleanup.</p>
-          </div>
-          <div class="forecast-visual" aria-label="World Cup predictor model architecture">
-            <p class="forecast-title">Forecast stack</p>
-            <div class="forecast-orbit">
-              <span>Random Forest</span>
-              <span>Dixon-Coles</span>
-              <span>Elo</span>
-              <strong>Exact-score<br />ensemble</strong>
-            </div>
-            <dl>
-              <div><dt>Format</dt><dd>48 teams</dd></div>
-              <div><dt>Runs</dt><dd>100k sims</dd></div>
-              <div><dt>Serving</dt><dd>FastAPI</dd></div>
-            </dl>
+      <div class="project-pair">
+        <article class="project-summary">
+          <p class="eyebrow">Developer Infrastructure</p>
+          <h3>PatchGuard</h3>
+          <p>Built a GitHub Action and dashboard that trace Python PR changes to affected functions, run pytest, Ruff, and Bandit in Docker, and explain which findings triggered the merge policy.</p>
+          <p class="annotation">The browser demo shows recorded reports.</p>
+          <div class="link-row">
+            <a class="text-link" href="https://kaiwenmo1.github.io/patchguard/">Inspect Sample Reports <span aria-hidden="true">&nearr;</span></a>
+            <a class="text-link" href="https://github.com/KaiwenMo1/patchguard">PatchGuard Source <span aria-hidden="true">&nearr;</span></a>
           </div>
         </article>
 
-        <article class="project-card supporting-card project-stock">
-          <p class="tag tag-stock">C++ Systems Demo</p>
-          <h3>C++ Stock Market Simulation</h3>
-          <p>High-performance exchange simulator with order matching, median price reporting, trader analytics, and time-traveler strategy output.</p>
-          <ul>
-            <li>Implemented a C++17 matching engine with priority queues, custom parsing, and strict price-time execution semantics.</li>
-            <li>Processes large local inputs around 100 ms and exposes multiple analytics modes through production-style CLI flags.</li>
-            <li>Wrapped the private engine in a hosted Flask runner so recruiters can test behavior without exposing class-project source code.</li>
-          </ul>
-          <a href="https://stock-simulation-web.onrender.com" class="inline-link" target="_blank" rel="noopener noreferrer">Launch Stock Simulator</a>
-        </article>
-
-        <article class="project-card supporting-card project-mapreduce">
-          <p class="tag tag-mapreduce">Distributed Systems</p>
-          <h3>Distributed MapReduce Framework</h3>
-          <p>Python manager-worker framework with CLI job submission, mapper/reducer executables, and socket-based coordination.</p>
-          <ul>
-            <li>Implemented worker registration, task scheduling, map/reduce partitioning, heartbeat-aware coordination, and deterministic output generation.</li>
-            <li>Uses TCP/UDP socket communication across manager and worker processes to coordinate multi-stage jobs end-to-end.</li>
-          </ul>
-          <p class="demo-note">Architecture video planned.</p>
-        </article>
-
-        <article class="project-card supporting-card project-search">
-          <p class="tag tag-search">Search Infra</p>
-          <h3>Scalable Search Engine</h3>
-          <p>Multi-service search system with segmented index servers, a Flask search frontend, and ranked retrieval over a document corpus.</p>
-          <ul>
-            <li>Built a 3-shard index architecture to parallelize retrieval and merge ranked results through a search aggregator.</li>
-            <li>Implemented query-time scoring that combines tf-idf relevance signals with PageRank-style link authority.</li>
-          </ul>
-          <a href="search.html" class="inline-link">View Search Engine Snapshot</a>
-        </article>
-
-        <article class="project-card supporting-card project-asl">
-          <p class="tag tag-asl">Applied ML</p>
-          <h3>ASL Sign Translator</h3>
-          <p>Real-time sign-language translation prototype combining browser landmark capture, WebSocket inference, and sequence modeling.</p>
-          <ul>
-            <li>Built a Next.js frontend and FastAPI WebSocket backend for streaming landmark sequences and returning structured predictions.</li>
-            <li>Integrated MediaPipe hand landmarks, normalization/feature engineering, gesture gating, and a GRU-based Keras model path.</li>
-          </ul>
-          <p class="demo-note">Demo polish in progress.</p>
-        </article>
-
-        <article class="project-card supporting-card project-social">
-          <p class="tag tag-social">Full Stack</p>
-          <h3>Full-Stack Social Media Platform</h3>
-          <p>React + Flask + SQLite app with authentication, posts, comments, likes, media uploads, and infinite scrolling feed.</p>
-          <ul>
-            <li>Developed a React client with API-driven pagination and stateful UI for posts, likes, and comments.</li>
-            <li>Designed Flask APIs with session authentication, authorization checks, REST endpoints, and upload handling.</li>
-          </ul>
-          <a href="https://fullstack-social-media-jtd4.onrender.com" class="inline-link" target="_blank" rel="noopener noreferrer">Launch Social Web App</a>
-          <p class="demo-note">Free-tier hosting may take 30-60 seconds on first load.</p>
-        </article>
-
-        <article class="project-card supporting-card project-wade">
-          <p class="tag tag-wade">NDA-Limited</p>
-          <h3>Wade Trim MDP Geospatial Interface</h3>
-          <p>NDA-restricted infrastructure visualization work. Public portfolio details are intentionally limited.</p>
-          <ul>
-            <li>Contributed to a map-based prototype for inspecting modeled infrastructure data, scenario layers, and result overlays.</li>
-            <li>Public demo will use only approved screenshots and sanitized descriptions.</li>
-          </ul>
-          <p class="demo-note">Approved screenshot placeholder coming soon.</p>
-        </article>
-
-        <article class="project-card supporting-card full-width project-research">
-          <p class="tag tag-research">Honors Research</p>
-          <h3>Economics Honors Research (ECON 495)</h3>
-          <p>Built an automated data pipeline to scrape and reconstruct transfer market activity for publicly traded soccer clubs, then measured event-window market reactions and abnormal returns.</p>
-          <ul>
-            <li><strong>Key findings - average delta excess return (2023/24 season):</strong>
-              <ul class="sub-list">
-                <li class="club-row"><span class="club-pill club-dortmund">Dortmund <span class="metric-rise">+0.666%</span></span>; <span class="club-pill club-manutd">Manchester United <span class="metric-drop">-0.959%</span></span>; <span class="club-pill club-juventus">Juventus <span class="metric-rise">+0.777%</span></span></li>
-              </ul>
-            </li>
-            <li><strong>Average outcomes - (delta market value, delta excess return) (2023/24):</strong>
-              <ul class="sub-list">
-                <li class="club-row"><span class="club-pill club-juventus">Juventus <span class="metric-rise">(+1.043%, +1.047%)</span></span>; <span class="club-pill club-dortmund">Dortmund <span class="metric-drop">(-1.073%, -0.016%)</span></span>; <span class="club-pill club-manutd">Manchester United <span class="metric-drop">(-2.552%, -2.693%)</span></span></li>
-              </ul>
-            </li>
-            <li><strong>Empirical pattern:</strong> when player value exceeded transfer fee + wage, clubs tended to see stronger market value and excess return outcomes.</li>
-            <li><strong>Future direction:</strong> add NLP-based rumor credibility signals to improve forecasting of market sentiment and valuation shifts.</li>
-          </ul>
-          <img src="result.png" alt="ECON 495 regression and comparison result figure" class="research-figure" />
-          <a href="Mo_Kaiwen_ECON495_final.pdf" class="inline-link" target="_blank" rel="noopener noreferrer">Read research paper (PDF)</a>
-          <p class="legal-note">Academic citation or reuse requires author permission. Educational review only; all rights reserved.</p>
+        <article class="project-summary">
+          <p class="eyebrow">C++ Systems</p>
+          <h3>Exchange Simulator</h3>
+          <p>Implemented price-time priority matching with priority queues. The C++ engine processed a 100,000+ trade test case in under a second locally. A Flask UI exposes the simulator without publishing coursework source.</p>
+          <p class="annotation">Hosted demo may take a moment to wake up.</p>
+          <div class="link-row">
+            <a class="text-link" href="https://stock-simulation-web.onrender.com/">Run the Exchange Simulator <span aria-hidden="true">&nearr;</span></a>
+          </div>
         </article>
       </div>
+
+      <details class="project-archive">
+        <summary>More Projects &amp; Research</summary>
+        <ul class="archive-list">
+          <li><h3>Transfer Stock Analyst</h3><p>Clusters duplicate transfer rumors, scores source credibility, and builds time-aware market features for publicly listed clubs. It extends my Michigan economics research on player transfers and market reactions.</p><div class="link-row"><a href="https://kaiwenmo1.github.io/soccer_transfer_rumor_impacts/">Dashboard</a><a href="https://github.com/KaiwenMo1/soccer_transfer_rumor_impacts">Source</a><a href="Mo_Kaiwen_ECON495_final.pdf">Research Paper (PDF)</a></div></li>
+          <li><h3>Distributed MapReduce</h3><p>Scheduled map and reduce work across Python worker processes, using socket messages for coordination and heartbeats to track workers.</p></li>
+          <li><h3>Search Engine</h3><p>Queried a three-shard inverted index in parallel and merged rankings based on TF-IDF and PageRank.</p><a href="search.html">View Search Demo Screenshot</a></li>
+          <li><h3>World Cup 2026 Forecast Lab</h3><p>Modeled exact scores and used Monte Carlo simulation to play out the 48-team tournament. The repo documents chronological holdouts and a runnable baseline.</p><a href="https://github.com/KaiwenMo1/worldcup2026">Source and Setup</a></li>
+          <li><h3>Social Media Platform</h3><p>Built a React feed backed by Flask APIs for sessions, pagination, likes, comments, and media uploads.</p><a href="https://fullstack-social-media-jtd4.onrender.com/">Open Hosted App</a></li>
+          <li><h3>ASL Sign Translator</h3><p>Team prototype that streams MediaPipe hand landmarks to a FastAPI WebSocket service for gesture classification.</p></li>
+        </ul>
+      </details>
     </section>
 
-    <section class="container panel reveal">
-      <h2>Experience Snapshot</h2>
-      <div class="timeline">
-        <article class="timeline-item">
-          <p class="time">May 2025 - Aug 2025</p>
-          <h3 class="timeline-org">Next Play Games Inc.</h3>
-          <p class="timeline-role">Software Engineer Intern (AI Team Lead)</p>
+    <section id="education" class="shell ledger" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div class="ledger-rows">
+        <article class="ledger-row">
+          <div><h3>University of California, Los Angeles</h3><p class="role">M.S. in Computer Science</p></div>
+          <p class="date">Expected Jun 2028</p>
+          <p>Peer Advisor, UCLA Samueli Office of Academic and Student Affairs</p>
         </article>
-        <article class="timeline-item">
-          <p class="time">Jan 2026 - Present</p>
-          <h3 class="timeline-org">Wade Trim</h3>
-          <p class="timeline-role">Software Engineer Intern (Industry-Sponsored MDP)</p>
+        <article class="ledger-row">
+          <div><h3>University of Michigan, Ann Arbor</h3><p class="role">B.S. in Computer Science and Economics</p></div>
+          <p class="date">May 2026</p>
         </article>
-        <article class="timeline-item">
-          <p class="time">May 2025 - Dec 2025</p>
-          <h3 class="timeline-org">Michigan Division I Volleyball Team</h3>
-          <p class="timeline-role">Tech Assistant</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="container contact-cta reveal">
-      <div>
-        <h2>Interested in the engineering behind the demos?</h2>
-        <p>I am happy to walk through architecture decisions, tradeoffs, and what I would build next.</p>
-      </div>
-      <div class="contact-actions">
-        <a class="btn primary" href="mailto:kaiwenmo@umich.edu">Email Kaiwen</a>
-        <a class="inline-link" href="https://www.linkedin.com/in/kevin-mo-702185295" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="inline-link" href="https://github.com/KaiwenMo1" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Kaiwen Mo · Built with vanilla HTML, CSS, and JavaScript.</p>
-    <a href="#top">Back to top</a>
+  <footer id="contact">
+    <div class="shell footer-inner">
+      <div><h2>Contact</h2><a href="mailto:kaiwenmo@umich.edu">kaiwenmo@umich.edu</a></div>
+      <nav aria-label="Contact and personal links">
+        <a href="https://www.linkedin.com/in/kevin-mo-702185295/">LinkedIn</a>
+        <a href="https://github.com/KaiwenMo1">GitHub</a>
+        <a href="my_fun_side.html">Fun Side</a>
+      </nav>
+    </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
